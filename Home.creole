@@ -6,16 +6,21 @@
  **1. Access MOdifiers **
 **2 Non access Modifiers**
 
-**** **Access Modifiers:**
+### Access Modifiers
 To use a modifier, you include its keyword in the defination of a cl;ass, method, or variable
  the four levels are:
+
+
 
        Default : Default has scope only inside the same package.
        Public : Public scope is visible everywhere
      Protected : Protected has scope within the package and all sub classes 
       Private : Private has scope only within the classes 
 
-**Non Access Modifiers**
+
+
+## Non Access Modifiers
+
 Non-access modifiers do not change the accessibility of variables and methods, but they do provide them special properties. Non-access modifiers are of 5 types,
 
 
