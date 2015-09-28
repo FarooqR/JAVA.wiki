@@ -1,0 +1,48 @@
+**** What are Modifiers in Java?
+
+
+ Keywords that are added to change the meaning of definations of classes,methods or variables are called modifiers. Java language has many types of modifiers.
+**** TWO are the following:
+ 1. Access MOdifiers 
+2 Non access Modifiers
+
+**** Access Modifiers:
+To use a modifier, you include its keyword in the defination of a cl;ass, method, or variable
+ the four levels are:
+
+Default : Default has scope only inside the same package
+    Public : Public scope is visible everywhere
+    Protected : Protected has scope within the package and all sub classes
+    Private : Private has scope only within the classes
+
+**Non Access Modifiers**
+Non-access modifiers do not change the accessibility of variables and methods, but they do provide them special properties. Non-access modifiers are of 5 types,
+
+
+    The **Static** modifier for creating class methods and variables.
+    The **Final** modifier for finalizing the implementation of classes, methods and variables.
+    The **Abstract **modifier for creating abstract classes and methods.
+    The **Synchronized **and volatile modifiers which are used for threads.
+
+
+
+
+****Constructors in Java****
+ The way through which we assign values to private variables this is done with something called constructors. This is the method you can use to set initial values for field variables.
+When you create an object java call the **constructor.**If their is **no constructor java **automatically create constructors.Constructor methods takes the **same name **as the class.
+
+Class human{
+
+human(){
+
+system.out.println("humans are goog beahaviour ");}
+
+Public static void main(string args[]){
+
+human b=new human();
+
+}
+
+}
+
+
