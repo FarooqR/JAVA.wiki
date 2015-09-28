@@ -6,7 +6,8 @@
  **1. Access MOdifiers **
 **2 Non access Modifiers**
 
-### Access Modifiers
+### Access Modifiers:
+
 To use a modifier, you include its keyword in the defination of a cl;ass, method, or variable
  the four levels are:
 
@@ -19,15 +20,15 @@ To use a modifier, you include its keyword in the defination of a cl;ass, method
 
 
 
-## Non Access Modifiers
+## Non Access Modifiers:
 
 Non-access modifiers do not change the accessibility of variables and methods, but they do provide them special properties. Non-access modifiers are of 5 types,
 
 
-    The **Static** modifier for creating class methods and variables.
-    The **Final** modifier for finalizing the implementation of classes, methods and variables.
-    The **Abstract **modifier for creating abstract classes and methods.
-    The **Synchronized **and volatile modifiers which are used for threads.
+   # The **Static** modifier for creating class methods and variables.
+   # The **Final** modifier for finalizing the implementation of classes, methods and variables.
+   # The **Abstract **modifier for creating abstract classes and methods.
+    # The **Synchronized **and volatile modifiers which are used for threads.
 
 
 
