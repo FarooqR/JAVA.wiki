@@ -1,12 +1,12 @@
-**** What are Modifiers in Java?
+****** What are Modifiers in Java?**
 
 
  Keywords that are added to change the meaning of definations of classes,methods or variables are called modifiers. Java language has many types of modifiers.
 **** TWO are the following:
- 1. Access MOdifiers 
-2 Non access Modifiers
+ **1. Access MOdifiers **
+**2 Non access Modifiers**
 
-**** Access Modifiers:
+**** **Access Modifiers:**
 To use a modifier, you include its keyword in the defination of a cl;ass, method, or variable
  the four levels are:
 
