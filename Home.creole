@@ -6,7 +6,7 @@
  **1. Access MOdifiers **
 **2 Non access Modifiers**
 
-### Access Modifiers:
+## Access Modifiers:
 
 To use a modifier, you include its keyword in the defination of a cl;ass, method, or variable
  the four levels are:
@@ -41,13 +41,17 @@ Non-access modifiers do not change the accessibility of variables and methods, b
  The way through which we assign values to private variables this is done with something called constructors. This is the method you can use to set initial values for field variables.
 When you create an object java call the **constructor.**If their is **no constructor java **automatically create constructors.Constructor methods takes the **same name **as the class.
 
-Class human{
+ # Class human{
 
-human(){
+human()
+{
 
-system.out.println("humans are goog beahaviour ");}
 
-Public static void main(string args[]){
+system.out.println("humans are goog beahaviour ");
+}
+
+Public static void main(string args[])
+{
 
 human b=new human();
 
